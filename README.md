@@ -23,6 +23,12 @@ alternando entre terminais e janelas.
 - **Casa e mídia**: controle de TV e música, integração com mensagens e agenda.
 - Mostra o **consumo das cotas** dos planos de IA para não ser pego de surpresa.
 
+## Telas
+
+| Ilha recolhida |
+|---|
+| <img src="docs/prints/ilha-recolhida.png" alt="Ilha recolhida do Novelo com o mascote, data e hora e indicadores de estado" width="272"/> |
+
 ## Arquitetura
 
 ```mermaid
